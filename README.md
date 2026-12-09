@@ -28,30 +28,14 @@
 
 ## Publications / Research Work
 
-### Peer-Reviewed Journal Articles
+- **BGHL: Convergence-Guided Hint Cascades for Benchmarking LLM-Driven Adaptive Grammar Tutoring in Bangla**  
+  *IEEE ICCIT 2026 — Peer-Reviewed (Oral Presentation, To appear in IEEE Xplore)*  
+  Dataset (*Bangla Grammar QA Dataset with Prerequisite Knowledge, Multi-Stage Hints and Hint Convergence Scores — Mendeley Data, 2026*): https://doi.org/10.17632/tsdvtzwwpn.1
+
 - **SSC-BanglaTutor: A Curriculum-Aligned Bengali Dataset for Intelligent Tutoring Systems**  
-  *Data in Brief, Vol. 65, 2026*  
-  DOI: https://doi.org/10.1016/j.dib.2026.112597 | Dataset: https://doi.org/10.17632/krn9bzypsn.2
-
-### Open-Access Datasets (Mendeley Data)
-- **A Structured Corpus for Physics Formula Retrieval with Prerequisite Dependency Mappings and Problem Decompositions**  
-  *Mendeley Data, V1, September 2026* — 10,000 curriculum-aligned SSC Physics word problems annotated with primary formulas, prerequisite concepts, and step-by-step supporting formulas.  
-  DOI: https://doi.org/10.17632/jpzf4jzk9s.1
-
-- **A Bangla Grammar Question Answering Dataset with Prerequisite Knowledge, Multi-Stage Hints, and Hint Convergence Scores**  
-  *Mendeley Data, V1, September 2026* — 10,000 manually curated SSC Bangla grammar QA pairs with prerequisite mappings and progressive hint convergence rankings.  
-  DOI: https://doi.org/10.17632/tsdvtzwwpn.1
-
-- **Bengali Idiom Detection: A BIO-Annotated Dataset for Figurative Language Processing**  
-  *Mendeley Data, V3, August 2026* — 30,100 token-level BIO-annotated sentences covering idiomatic and literal usages across diverse Bengali contexts.  
-  DOI: https://doi.org/10.17632/dw7gpmz39m.3
-
-### Ongoing Research
-- **Chatgaya-30K: Chittagonian–Standard Bengali Parallel Dataset & Neural Dialect Normalization** *(Manuscript in Preparation — Data in Brief)*  
-  30,000-entry low-resource dialect parallel corpus with multilingual Transformer benchmarks (`mT5`, `BanglaT5`, `NLLB-200`, `IndicBARTSS`) for Chittagonian–Bangla–English translation and normalization.
-
-- **Bengali Grammatical Error Correction (GEC) Corpus** *(In Progress)*  
-  Collaborative 50,000-sentence curriculum-aligned dataset for sentence- and paragraph-level Bengali grammatical error detection and correction.
+  *Data in Brief (Elsevier), 2026 — Peer-Reviewed*  
+  Paper DOI: https://doi.org/10.1016/j.dib.2026.112597  
+  Dataset (*Mendeley Data, 2026*): https://doi.org/10.17632/krn9bzypsn.2
 
 ---
 
